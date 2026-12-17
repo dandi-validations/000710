@@ -1,0 +1,20 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-17 13:42:29,914 [    INFO] Validating 4 files
+2026-12-17 13:42:38,548 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:42:38,567 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:42:38,569 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:42:38,727 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:47:20,506 [    INFO] [1/4] sub-VR33/sub-VR33_ecephys.nwb: failed
+2026-12-17 13:47:20,507 [    INFO] [2/4] sub-VR34/sub-VR34_ecephys.nwb: failed
+2026-12-17 13:47:20,507 [    INFO] [3/4] sub-VR36/sub-VR36_ecephys.nwb: failed
+2026-12-17 13:47:20,507 [    INFO] [4/4] sub-VR32/sub-VR32_ecephys.nwb: failed
+2026-12-17 13:47:20,617 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.42.27Z-3868.log
+Error: A process in the process pool was terminated abruptly while the future was running or pending.
+dandi validate did not complete; no results are recorded.
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
